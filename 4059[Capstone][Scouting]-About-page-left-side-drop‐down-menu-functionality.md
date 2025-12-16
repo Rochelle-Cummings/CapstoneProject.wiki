@@ -1,4 +1,4 @@
-# **4059[Capstone][Scouting] About page left side drop-down menu functionality**
+# **Jira Test Cases ‐ Component 1 About Page Menu**
 
 ## **Description**
 Each menu item leads to the correct page of information. 
